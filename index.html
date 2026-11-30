@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- EDIT: fill in phone, email and areaServed before going live. Keep these identical to the Google Business Profile. -->
+<!-- Keep phone and email identical to the Google Business Profile. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,8 +22,8 @@
   "name": "Occupational Eyecare Network",
   "legalName": "Occupational Eyecare Network LLC",
   "url": "https://oen-llc.com/",
-  "telephone": "+1-000-000-0000",
-  "email": "info@oen-llc.com",
+  "telephone": "+1-877-496-8332",
+  "email": "rxsafety@oen-llc.com",
   "areaServed": "Michigan",
   "description": "Prescription safety eyewear and vision care programs for Michigan employers and their workforce."
 }
@@ -160,6 +160,28 @@
   .contact-list li:last-child { border-bottom: none; }
   .contact-list .label { font-weight: 600; color: var(--navy); min-width: 110px; }
 
+  /* Contact form */
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .field.full { grid-column: 1 / -1; }
+  .field label { font-weight: 600; font-size: 14px; color: var(--navy); }
+  .field input, .field select, .field textarea {
+    font: inherit; font-size: 16px; padding: 11px 12px; border: 1px solid #c9d3dd;
+    border-radius: 8px; background: #fff; color: var(--ink); width: 100%;
+  }
+  .field textarea { min-height: 120px; resize: vertical; }
+  .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--teal); outline-offset: 1px; border-color: var(--teal); }
+  .form-note { font-size: 13px; color: var(--muted); margin: 0; }
+  .consent { display: flex; gap: 10px; align-items: flex-start; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 8px; padding: 14px; }
+  .consent input { width: 18px; height: 18px; margin-top: 3px; flex-shrink: 0; accent-color: var(--teal); }
+  .consent label { font-weight: 400; font-size: 14px; color: var(--ink); }
+  .consent small { display: block; margin-top: 6px; color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+  .field.form-actions { flex-direction: row; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .form-actions button { cursor: pointer; font-family: inherit; }
+  #form-status { font-size: 14px; color: var(--teal-dark); font-weight: 600; }
+  .stack { display: grid; gap: 22px; }
+  footer a { color: #cfe0ee; }
+  footer .links { display: flex; gap: 18px; flex-wrap: wrap; }
   footer { background: #0b1f33; color: #9fb2c4; padding: 32px 0; font-size: 14px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
@@ -183,6 +205,7 @@
     section { padding: 60px 0; }
     .band { padding: 28px; }
     .contact-list li { flex-direction: column; gap: 2px; }
+    .form-grid { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -267,8 +290,7 @@
           <h3>Interested in a program for your workplace?</h3>
           <p>Tell us about your team and we'll walk you through how it works.</p>
         </div>
-        <!-- EDIT: email address -->
-        <a class="btn btn-primary" href="mailto:info@oen-llc.com?subject=Occupational%20eyewear%20program%20inquiry">Contact Us</a>
+        <a class="btn btn-primary" href="#contact">Contact Us</a>
       </div>
     </div>
   </section>
@@ -318,23 +340,74 @@
   </section>
 
   <section id="contact" class="soft">
-    <div class="wrap grid grid-2" style="align-items: start;">
-      <div class="section-head" style="margin-bottom: 0;">
+    <div class="wrap">
+      <div class="section-head">
         <div class="kicker">Contact</div>
         <h2>Get in touch</h2>
-        <p>Employers and employees can reach us by phone or email.</p>
+        <p>Send us a message and we'll get back to you, or reach us directly by phone or email.</p>
       </div>
-      <div class="card">
-        <!-- EDIT: keep these identical to the Google Business Profile -->
-        <ul class="contact-list">
-          <li><span class="label">Phone</span><a href="tel:+10000000000">(000) 000-0000</a></li>
-          <li><span class="label">Email</span><a href="mailto:info@oen-llc.com">info@oen-llc.com</a></li>
-          <li><span class="label">Service area</span><span>Michigan</span></li>
-          <li><span class="label">Hours</span><span>Monday–Friday, 8:00 AM – 5:00 PM</span></li>
-        </ul>
-        <div style="margin-top: 22px;">
-          <!-- LATER: swap to the Adit booking link and "Book an Appointment" -->
-          <a class="btn btn-dark" href="mailto:info@oen-llc.com?subject=Appointment%20request">Email to Schedule</a>
+      <div class="grid grid-2" style="align-items: start;">
+        <div class="card">
+          <!-- Keep these identical to the Google Business Profile -->
+          <ul class="contact-list">
+            <li><span class="label">Phone</span><a href="tel:+18774968332">(877) 496-8332</a></li>
+            <li><span class="label">Email</span><a href="mailto:rxsafety@oen-llc.com">rxsafety@oen-llc.com</a></li>
+            <li><span class="label">Service area</span><span>Michigan</span></li>
+            <li><span class="label">Hours</span><span>Monday–Friday, 8:00 AM – 5:00 PM</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <!-- Web3Forms: get a free access key at web3forms.com using rxsafety@oen-llc.com and paste it below -->
+          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="YOUR-WEB3FORMS-ACCESS-KEY">
+            <input type="hidden" name="subject" value="New contact form message from oen-llc.com">
+            <input type="hidden" name="from_name" value="oen-llc.com contact form">
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="form-grid">
+              <div class="field">
+                <label for="cf-name">Name</label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="cf-company">Company (optional)</label>
+                <input id="cf-company" name="company" type="text" autocomplete="organization">
+              </div>
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="cf-phone">Mobile phone</label>
+                <input id="cf-phone" name="phone" type="tel" autocomplete="tel">
+              </div>
+              <div class="field full">
+                <label for="cf-type">I am</label>
+                <select id="cf-type" name="contact_type">
+                  <option>An employer interested in a program</option>
+                  <option>An employee with a question</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" required></textarea>
+                <p class="form-note">Please don't include prescriptions or other medical information in this form.</p>
+              </div>
+              <div class="field full">
+                <div class="consent">
+                  <input id="cf-sms" name="sms_consent" type="checkbox" value="Yes - agreed to receive SMS notifications">
+                  <label for="cf-sms">By submitting this form, you agree to receive SMS notifications from Occupational Eyecare Network.
+                    <small>Optional. Message frequency varies. Message and data rates may apply. Reply STOP to cancel or HELP for help. Consent is not a condition of service. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</small>
+                  </label>
+                </div>
+              </div>
+              <div class="field full form-actions">
+                <button class="btn btn-dark" type="submit">Send Message</button>
+                <span id="form-status" role="status"></span>
+              </div>
+            </div>
+          </form>
         </div>
       </div>
     </div>
@@ -345,7 +418,7 @@
 <footer>
   <div class="wrap">
     <span>&copy; <span id="yr">2026</span> Occupational Eyecare Network LLC</span>
-    <span>Please don't send prescriptions or medical information by email. We'll provide a secure way to share them.</span>
+    <span class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></span>
   </div>
 </footer>
 
@@ -361,6 +434,22 @@
     if (btn) btn.setAttribute('aria-expanded', 'false');
   }
   document.getElementById('yr').textContent = new Date().getFullYear();
+
+  var form = document.getElementById('contact-form');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var status = document.getElementById('form-status');
+    var data = new FormData(form);
+    if (!document.getElementById('cf-sms').checked) data.set('sms_consent', 'No');
+    status.textContent = 'Sending...';
+    fetch(form.action, { method: 'POST', headers: { 'Accept': 'application/json' }, body: data })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res.success) { status.textContent = 'Thanks! We\'ll be in touch soon.'; form.reset(); }
+        else { status.textContent = 'Something went wrong. Please call or email us instead.'; }
+      })
+      .catch(function () { status.textContent = 'Something went wrong. Please call or email us instead.'; });
+  });
 </script>
 </body>
 </html>
